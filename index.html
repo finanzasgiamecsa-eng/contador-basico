@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contador</title>
+    <style>
+        body {
+            background-color: #18586b;
+            color: white;
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 10px;
+        }
+
+        #numero {
+            text-shadow: 0 0 10px #00ffff;
+            font-size: 40px;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Contador de números básicos</h1>
+
+    <div id="numero">0</div>
+
+    <button onclick="sumar()">+</button>
+    <button onclick="restar()">-</button>
+    <button onclick="reiniciar()">0</button>
+    <button onclick="multiplicar()">*</button>
+    <button onclick="dividir()">/</button>
+    <script>
+        let contador = 0;
+
+        function sumar() {
+            contador++;
+            document.getElementById("numero").textContent = contador;
+        }
+
+        function restar() {
+            contador--;
+            document.getElementById("numero").textContent = contador;
+        }
+
+        function reiniciar() {
+            contador = 0;
+            document.getElementById("numero").textContent = contador;
+        }
+
+        function multiplicar() {
+            contador *= 2; // 
+            document.getElementById("numero").textContent = contador;
+        }
+   
+   
+   function dividir() {
+            contador /= 2; // 
+            document.getElementById("numero").textContent = contador;
+        }
+   
+   
+   
+   
+   
+   </script>
+
+</body>
+</html>
